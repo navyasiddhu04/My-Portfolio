@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navya's Portfolio</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #e6f0fa; /* light blue background */
+      color: #333;
+      display: flex;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 220px;
+      height: 100vh;
+      background: linear-gradient(180deg, #2575fc, #6a11cb);
+      padding: 20px;
+      box-sizing: border-box;
+      position: fixed;
+      top: 0;
+      left: 0;
+    }
+
+    .sidebar h2 {
+      color: #fff;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .sidebar a {
+      display: block;
+      color: #fff;
+      text-decoration: none;
+      padding: 12px;
+      margin: 8px 0;
+      border-radius: 6px;
+      transition: background 0.3s;
+    }
+
+    .sidebar a:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    /* Main content */
+    .content {
+      margin-left: 240px;
+      padding: 30px;
+      flex: 1;
+    }
+
+    .section {
+      margin-bottom: 50px;
+      padding: 20px;
+      background: #f9fbff;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .section h2 {
+      color: #2575fc;
+      margin-bottom: 15px;
+    }
+
+    /* Profile photo styling */
+    .profile-pic {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 5px solid #fff;
+      display: block;
+      margin: 0 auto 15px;
+      object-fit: cover;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+      transition: transform 0.3s ease;
+    }
+
+    .profile-pic:hover {
+      transform: scale(1.05);
+    }
+
+    /* Skills in two columns */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+    }
+
+    .skills-grid ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .skills-grid ul li {
+      background: #e9f0ff;
+      margin: 6px 0;
+      padding: 10px 15px;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+
+    .skills-grid ul li:hover {
+      background: #d0e1ff;
+    }
+
+    /* Certificates styling */
+    .certificates ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .certificates li {
+      margin: 12px 0;
+      padding: 10px;
+      background: #eef4ff;
+      border-radius: 6px;
+    }
+
+    .certificates a {
+      color: #2575fc;
+      font-weight: bold;
+      margin-left: 8px;
+      text-decoration: none;
+    }
+
+    .certificates a:hover {
+      text-decoration: underline;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 14px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>Navya</h2>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#goals">Goals</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- Main Content -->
+  <div class="content">
+    <div class="section" id="home">
+      <!-- Your actual photo -->
+      <img src="myphoto.jpeg" alt="My Photo" class="profile-pic">
+      <h2>Hi, I'm Navya Siddhu 👋</h2>
+      <p>B.Tech CSE Student | Aspiring Frontend Developer | UI Designer | Learner</p>
+    </div>
+
+    <div class="section" id="about">
+      <h2>About Me</h2>
+      <p>Hey visitors, I'm a 3rd year Computer Science Engineering student with a strong passion for technology, software development and problem solving. Currently deepening my knowledge in Data Structure, Data Management and emerging technologies like AI and cloud computing. I'm seeking internships and opportunities where I can contribute meaningfully while gaining hands-on experience.</p>
+      <p><strong>Let's connect and collaborate on exciting tech ideas!!!</strong></p>
+    </div>
+
+    <div class="section" id="education">
+      <h2>Education</h2>
+      <p><strong>B.Tech CSE</strong> - Chandigarh University (2023–2027)</p>
+    </div>
+
+    <div class="section skills" id="skills">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <ul>
+          <li>HTML, CSS, JavaScript</li>
+          <li>Frontend Development</li>
+          <li>UI Designing</li>
+          <li>DSA (in progress)</li>
+        </ul>
+        <ul>
+           <li>Problem Solving</li>
+          <li>Decision Making</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section" id="goals">
+      <h2>Goals</h2>
+      <p>I want to become a professional <strong>UI Designer</strong> and <strong>Frontend Developer</strong> till 2026.</p>
+    </div>
+
+    <div class="section certificates" id="certificates">
+      <h2>Certificates</h2>
+      <p>Here are some of my certifications:</p>
+      <ul>
+        <li>
+          <strong>Database and SQL</strong> – Infosys (Sep 2025)  
+          <a href="Database Infosys Certificate.pdf" target="_blank">View PDF</a> | 
+          <a href="https://verify.onwingspan.com/" target="_blank">Verify</a>
+        </li>
+        <li>
+          <strong>Databases and SQL for Data Science with Python</strong> – IBM (Mar 2025)  
+          <a href="Database IBM certificate.pdf" target="_blank">View PDF</a> | 
+          <a href="https://coursera.org/verify/13TYDG0NDD4H" target="_blank">Verify</a>
+        </li>
+        <li>
+          <strong>Build a Computer Vision App with Azure Cognitive Services</strong> – Microsoft (Apr 2025)  
+          <a href="coa 23bcs11585.pdf" target="_blank">View PDF</a> | 
+          <a href="https://www.coursera.org/learn/comparch" target="_blank">Verify</a>
+        </li>
+        <li>
+          <strong>Introduction to Relational Databases (RDBMS)</strong> – IBM (Mar 2025)  
+          <a href="intro to rdbms.pdf" target="_blank">View PDF</a> | 
+          <a href="https://coursera.org/verify/L3DRDB7YVKAE" target="_blank">Verify</a>
+        </li>
+        <li>
+          <strong>Data Science with Python</strong> – IBM (Mar 2025)  
+          <a href="Data Science with Python.pdf" target="_blank">View PDF</a> | 
+          <a href="https://coursera.org/verify/13TYDG0NDD4H" target="_blank">Verify</a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="section" id="contact">
+      <h2>Contact</h2>
+      <p><strong>Email:</strong> navya.siddhu04@gmail.com</p>
+      <p><strong>Phone:</strong> +91-7818963534</p>
+      <p><strong>Location:</strong> Mohali, India</p>
+    </div>
+
+    <div class="footer">
+      <p>© 2025 Navya Siddhu | All Rights Reserved</p>
+    </div>
+  </div>
+</body>
+</html>
